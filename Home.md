@@ -1,1 +1,1 @@
-Welcome to the Past-Lab-BASIC wiki!
+Welcome to the Past-Lab wiki!
